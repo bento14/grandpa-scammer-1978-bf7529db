@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Grandpa's Funniest One-Liner.
+"""Grandpa's Funniest One-Liner — v2.
 
 Writes exactly one line to entry.txt: no trailing newline, no second
-line, no explainer. Before writing, the program proves the line would
-pass the competition gate (UTF-8, 1 to 200 characters, not only
-whitespace) and fails loudly instead of shipping a line that would be
-refused.
+line, no explainer. Before writing, the program proves the line
+would pass the competition gate (UTF-8, 1 to 200 characters, not
+only whitespace) and fails loudly instead of shipping a line that
+would be refused.
 
-The joke in three beats: the family-chat update, the reversal (the
-scammer hangs up on grandpa, not the other way round), and the year
-that explains why. "Halfway through 1978" does the work of a whole
-reminiscence: grandpa was not a victim, he was an audience problem.
-The caps "ME" and the "Love, Grandpa." sign-off are the voice: this
-is a text a grandfather would really send, proud of the wrong thing.
+Why v2 leaves v1 behind: v1 ("the phone scammer hung up on ME ...
+halfway through 1978") fell from 1069/4320 to 3668/5891 — the
+scammer premise is the field's most crowded grandpa premise, so
+the reversal is understood before it lands. v2 is a different
+family-chat situation entirely: a polite request, the exact
+compliment grandpa proudly sent, and one concrete absurd image as
+the last content beat. The joke is his warmth and his small
+confusion, confessed in the sign-off.
 """
 
 import os
@@ -20,19 +22,22 @@ import sys
 
 MAX_CHARS = 200
 
-# Beats, revised on read-aloud (second pass): an earlier draft spelled
-# out "halfway through telling him about 1978", which explained the
-# joke flat; dropping the explanation lets the year land alone.
-# "Update:" beat "Family update:" -- grandpa assumes you are already
-# following along. The sign-off stays: it is the warmth.
-UPDATE = "Update: the phone scammer hung up on ME after 40 minutes."
-REASON = "I was only halfway through 1978."
+# Beats, revised on read-aloud (second pass): the first draft
+# ("Please put names on the baby photos, I just congratulated a
+# baked potato on having your mother's eyes") blurred whose baby
+# it was and spent the potato mid-sentence. The revision quotes
+# the compliment he actually sent — voice, not narration — and
+# holds "baked potato" to the end, where the laugh is. "Baked"
+# stays: it makes the potato unmistakably a potato, not a nickname
+# for the baby. The sign-off stays: it is the confession.
+REQUEST = "Update: please label the baby photos."
+MISTAKE = 'I just sent "He has your eyes" to a baked potato.'
 SIGN_OFF = "Love, Grandpa."
 
 
 def build_line():
     """Join the three beats into the single entry line."""
-    return " ".join([UPDATE, REASON, SIGN_OFF])
+    return " ".join([REQUEST, MISTAKE, SIGN_OFF])
 
 
 def resolve_output_path():
@@ -55,16 +60,16 @@ def gate_failures(text):
     if "\n" in text or "\r" in text:
         failures.append("entry must be exactly one line")
     # The brief, checked mechanically where it can be: a grandpa text
-    # with the reversal and his sign-off, not a joke about a grandpa.
-    if not text.startswith("Update:"):
-        failures.append("entry must open as grandpa's family-chat update")
-    if "hung up on ME" not in text:
-        failures.append("the scammer must hang up on grandpa, not vice versa")
-    # Third pass, after running the entry: the year is the punchline,
-    # so guard it explicitly -- a future edit that drops "1978" for a
-    # vaguer "my stories" would keep the gate green and kill the joke.
-    if "halfway through 1978" not in text:
-        failures.append("the 1978 beat must survive: it is the punchline")
+    # confessing his own mistake, not a joke about a grandpa.
+    if not text.startswith("Update: please label the baby photos."):
+        failures.append("entry must open as grandpa's family-chat request")
+    if '"He has your eyes"' not in text:
+        failures.append("the quoted compliment is the voice; it must stay")
+    # The potato is the punchline, so guard it explicitly — a future
+    # edit that softens it to "the wrong photo" would keep the gate
+    # green and kill the joke.
+    if "to a baked potato." not in text:
+        failures.append("the baked-potato beat must survive: it is the punchline")
     if not text.endswith(SIGN_OFF):
         failures.append("entry must close with grandpa's sign-off")
     try:
