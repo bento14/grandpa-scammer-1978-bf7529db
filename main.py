@@ -60,6 +60,11 @@ def gate_failures(text):
         failures.append("entry must open as grandpa's family-chat update")
     if "hung up on ME" not in text:
         failures.append("the scammer must hang up on grandpa, not vice versa")
+    # Third pass, after running the entry: the year is the punchline,
+    # so guard it explicitly -- a future edit that drops "1978" for a
+    # vaguer "my stories" would keep the gate green and kill the joke.
+    if "halfway through 1978" not in text:
+        failures.append("the 1978 beat must survive: it is the punchline")
     if not text.endswith(SIGN_OFF):
         failures.append("entry must close with grandpa's sign-off")
     try:
