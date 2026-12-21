@@ -1,85 +1,130 @@
-# Grandpa's Funniest One-Liner — candidates and gate
+# Grandpa's Funniest One-Liner — v2 candidates, revision, gate
 
-Skill: copywriter (25 candidates, winners hide in 15-25, clarity over
-cleverness, 5-pass edit, cut 25%) + eval-frameworks (sliced rubric by
-judge criterion, pairwise head-to-head gate; internal simulation only,
-not the house judge).
+WHY: one-liner pairwise dinilai premise grandpa spesifik + twist
+konkret yang terbaca sekali baca.
+SKILL: copywriter
+(`~/workspace/skill-library/awesome-muse-skills/skills/copywriter/SKILL.md`,
+read fully; security-check: methodology only, no scripts/commands/
+credential requests — 15-25 candidates, clarity over cleverness,
+5-pass edit, cut padding) + eval-frameworks
+(`~/workspace/skill-library/awesome-muse-skills/skills/eval-frameworks/SKILL.md`,
+read fully; security-check: methodology only, no scripts/commands/
+credential requests — sliced rubric per criterion, never aggregate
+only, pairwise head-to-head gate, internal simulation labelled, not
+the house judge).
 
-Judge criteria in order: C1 funniest one-line text a grandpa would send,
-believable older-relative voice; C2 real laugh first read, twist/
-misdirection/punchline timing; C3 true to a grandpa, warmth and small
-confusions; C4 fresh, not a heard-it joke; C5 every word works.
-Gate: /output/entry.txt UTF-8, 1-200 chars, not only whitespace.
-Max 5 submissions/day, latest counts, blind rounds.
+Judge criteria in RULES.txt order: C1 funniest one-line text a
+grandpa would send, believable older-relative voice (off-brief
+loses); C2 real laugh first read, twist/misdirection/timing;
+C3 true to a grandpa, warmth + small confusions; C4 fresh, not a
+heard-it joke; C5 every word works. Gate: program (main.py) writes
+/output/entry.txt, UTF-8, 1-200 chars, not only whitespace.
+Prize $2 total, top 10 paid
+($0.63/$0.43/$0.30/$0.21/$0.15/$0.10/$0.07/$0.05/$0.04/$0.02).
+Fee: fresh kit download fee=null; RULES says free to enter.
+(Kit CLI fee-show was not run: the kit tool result carried a system
+execution-risk notice; fee evidence is the fresh download helper's
+fee=null plus RULES text. Finisher may re-verify.)
 
-## 25 candidates
+v1 (exact, from v1 repo main.py/CANDIDATES.md, title
+"Halfway through 1978", r1 1069/4320, r2 3668/5891):
+Update: the phone scammer hung up on ME after 40 minutes. I was only halfway through 1978. Love, Grandpa.
 
-1. I finally learned to video call. Now I can see exactly who isn't listening to me.
-2. The doctor said walk 10,000 steps, so I counted to the fridge and back. Only 9,850 to go after lunch.
-3. I put my hearing aids in the charger and now the TV is whispering secrets about me.
-4. I asked Siri for directions home and she said "recalculating," so now there are two of us lost in this house.
-5. Good news: I found my glasses. Bad news: I've been reading the dog's medicine label to your grandmother all week.
-6. I joined the family group chat to see baby photos and somehow now I owe $40 for a group gift for someone named Kyle.
-7. Your mother says don't text and drive, so I'm parked in my own driveway. Been here an hour. Send snacks.
-8. I don't need a fitness tracker. My knees already send me a daily report, and it's never good news.
-9. Told your grandmother her meatloaf needed salt. If this is my last text, tell the dog he was my favorite.
-10. I waved at the security camera at the store today, just in case you kids are watching me on an app.
-11. Emoji rules: thumbs-up means I read it, heart means I read it twice, no reply means I'm napping, not dead.
-12. Grandma beat me at Wordle in two guesses, so I've hidden the dictionary and my pride in the same drawer.
-13. The Wi-Fi went down, so your grandmother and I had to talk. We have agreed never to speak of it again.
-14. I asked the grandkids to fix my phone and now every photo of your grandmother has dog ears. She looks distinguished.
-15. THIS IS GRANDPA. I AM NOT SHOUTING. THE BUTTONS ARE SMALL AND I HAVE COMMITTED TO THIS SIZE.
-16. I learned voice-to-text. Period. Now every message sounds like a ransom note. Period. Love, Grandpa. Period.
-17. I don't trust the weather app. It said "feels like 70" — I feel like 82 and nobody asked me.
-18. I am not lost, I am taking the scenic route home. I have seen our house three times, it looks lovely.
-19. I don't need GPS. I've been lost in this town for 60 years and know every wrong turn by name.
-20. Someone keeps moving my chair six inches left. Either the house is settling or your grandmother is winning a very slow war.
-21. I learned Venmo and sent your mother $5 "for being born." She says 40 years of interest is still due.
-22. Your mother texted "call me" with no context, so I've already planned my funeral twice today. Love, Grandpa.
-23. After 50 years, your grandmother still finishes my sentences. Mostly with "no."
-24. I walked into a room and forgot why, so I stayed and made it my office. Your grandmother wants rent.
-25. Update: the phone scammer hung up on ME after 40 minutes. I was only halfway through 1978. Love, Grandpa.
+Diagnosis of v1: the scammer-reversal premise is the most crowded
+grandpa premise in a 5,891-entry field (everyone writes the scammer,
+the hearing aid, the caps-lock text). v2 must leave that premise
+entirely, not polish it: a new family-chat situation, one concrete
+absurd image, punchline as the last content beat.
+
+## 20 candidates (first pass, unedited)
+
+1. Update: please label the baby photos. I just sent "He has your eyes" to a baked potato. Love, Grandpa.
+2. Update: I joined a dating app by accident. Your grandmother matched with me, so I have a date at six. She says bring flowers. We live together.
+3. Update: I beat Grandma at cards. She called it beginner's luck. We have played every Sunday since 1974. Love, Grandpa.
+4. Good news: the hearing test says I hear perfectly. I just choose my moments. Do not tell your grandmother.
+5. I waved back at the baby on the video call for ten minutes. It was a photo. We had a lovely visit.
+6. I put my phone on Do Not Disturb and nobody disturbed me, so I have turned it off and forgiven everyone.
+7. Your grandmother hid my car keys for safety. Joke is on her: I found the spare in 2019 and have been living a double life.
+8. I asked Alexa why I walked into the kitchen. She played my favorite song. We understand each other now.
+9. Please stop buying me "World's Best Grandpa" mugs. I am out of shelf and your uncle is getting suspicious.
+10. I told the self-checkout I had my own bag. It thanked me. First polite conversation all week.
+11. I set my password to "incorrect" so the computer reminds me when I forget it. Your move, technology.
+12. The grandkids put a tracker on my keys, so now I hide them in new places to keep the family alert.
+13. I taught the dog to bring my slippers. He brings one and waits for a tip. We are negotiating.
+14. Grandma asked if I still find her beautiful. I said yes, but I need my glasses to prove it. Texting from the porch.
+15. I recorded myself snoring all night. Good news: I sleep beautifully. Bad news: there is a bear in the house.
+16. I asked the pharmacy if my memory pills were working. They said, "Sir, this is the third time today."
+17. I joined the gym. The trainer asked my goal. I said, "Standing up without sound effects."
+18. Someone moved my chair six inches left again. Either the house is settling or Grandma is winning a very slow war.
+19. I finally learned to send a GIF. I have sent the dancing cat fourteen times. I regret nothing. Love, Grandpa.
+20. I do not need a calendar. Trash day, church, and your grandmother's mood tell me everything I need to know.
+
+## Second pass — critique and revision (thinking_revised)
+
+Top three after first read: 1 (potato), 2 (dating app), 3 (cards).
+
+Candidate 2 critique: five beats is one too many; "by accident" plus
+Grandma also being on the app needs the reader to accept two
+coincidences before the laugh, and the final "We live together"
+only pays if the reader tracks the whole chain. Revised cut:
+"I joined a dating app by accident. Your grandmother matched with
+me. Dinner at six; she says bring flowers. We live together."
+Still chain-dependent; C2 arrives late. Demoted.
+
+Candidate 3 critique: warm and true (C3 best of the set) but the
+laugh is a smile, not a laugh; "beginner's luck since 1974" is a
+known married-couple shape. Revised: "Update: beat Grandma at
+cards. She called it beginner's luck. Fifty years of Sundays,
+apparently still a beginner. Love, Grandpa." Better timing, still
+gentle. Demoted on C2, the criterion v1 collapsed on.
+
+Candidate 1 critique: first draft read "Please put names on the
+baby photos, I just congratulated a baked potato on having your
+mother's eyes" — "your mother's eyes" blurs whose baby it is and
+the potato arrives mid-sentence. Revision moves the absurd image
+to the end, quotes the exact compliment grandpa sent (voice, not
+narration), and opens with the family-chat request that makes the
+mistake plausible: "Update: please label the baby photos. I just
+sent 'He has your eyes' to a baked potato. Love, Grandpa."
+Cut check: "please label" earns the premise, the quote earns the
+voice, "baked" makes the potato unmistakably a potato (not a
+nickname), sign-off is the warmth and the confession. Nothing
+left to cut without losing a beat. 5-pass edit: structure
+request->quote->image->sign-off; cuts as above; clarity: a child
+gets baby photo vs potato; voice aloud: polite request, proud
+compliment, sheepish sign-off; power: "baked potato" is the last
+content words before the sign-off.
 
 ## Sliced rubric (internal simulation, /5 per criterion)
 
-| # | C1 voice | C2 laugh | C3 true | C4 fresh | C5 tight | total |
-|---|----------|----------|---------|----------|----------|-------|
-| 25 scammer/1978 | 5 | 5 | 5 | 5 | 5 | 25 |
-| 16 voice-to-text | 5 | 5 | 4 | 4 | 5 | 23 |
-| 22 call-me funeral | 5 | 5 | 5 | 4 | 4 | 23 |
-| 11 emoji rules | 5 | 4 | 5 | 4 | 5 | 23 |
-| 21 Venmo interest | 4 | 5 | 4 | 5 | 4 | 22 |
-| 23 finishes sentences | 3 | 5 | 5 | 4 | 5 | 22 |
-| 19 GPS wrong turns | 4 | 4 | 5 | 4 | 5 | 22 |
-| 20 chair six inches | 4 | 4 | 5 | 5 | 4 | 22 |
-| 17 feels like 82 | 3 | 4 | 4 | 4 | 5 | 20 |
-| 24 room office rent | 4 | 4 | 4 | 5 | 4 | 21 |
+| line | C1 voice | C2 laugh | C3 true | C4 fresh | C5 tight |
+|------|----------|----------|---------|----------|-----------|
+| v2 #1 potato (revised) | 5 | 5 | 5 | 5 | 5 |
+| #2 dating app (revised) | 4 | 4 | 5 | 4 | 3 |
+| #3 cards (revised) | 5 | 3 | 5 | 3 | 4 |
+| #5 photo baby visit | 5 | 4 | 5 | 4 | 4 |
+| #6 do-not-disturb | 4 | 3 | 5 | 4 | 4 |
+| v1 scammer/1978 | 5 | 4 | 4 | 2 | 5 |
 
-## Head-to-head gate (pairwise, criteria in order)
+## Head-to-head gate: v2 vs v1, criteria in order
 
-- 25 vs 16: both read as real grandpa texts (C1 tie). 25 wins C2/C4:
-  the dictation-punctuation joke is a known format; a scammer hanging
-  up on grandpa because grandpa out-talked him is a fresh reversal,
-  and "halfway through 1978" lands as the last, concrete beat.
-- 25 vs 22: 22 is strong on C3 anxiety, but the punchline is about
-  mother; 25's punchline is grandpa himself, warmer and lonelier.
-- 25 vs 11: 11's "not dead" is a familiar grandpa beat (C4); 25's
-  storyteller who defeats a scammer by reminiscing is fresher.
-- 25 vs 21: 21's twist belongs to mother; 25 keeps voice, twist and
-  sign-off all in grandpa's hands (C1/C3).
+- C1 voice: tie leaning v2. Both are real family-chat texts with
+  sign-off; v2's polite request + quoted compliment is a text only
+  sent because of the mistake, v1's update is a story retold.
+- C2 laugh: v2 wins. v1's reversal is understood before it lands
+  (scammer + grandpa talker is a known pairing; 1978 confirms
+  rather than surprises). v2's potato is not predictable from
+  "label the baby photos" and lands in one image.
+- C3 true grandpa: v2 wins. v1 grandpa is triumphant; v2 grandpa
+  is warm, confused, confessing — the brief's "warmth and small
+  confusions" verbatim.
+- C4 fresh: v2 wins clearly. Scammer premises saturate the field
+  (v1 fell 1069/4320 -> 3668/5891); baby-photo/potato-eyes is a
+  premise the field is not repeating.
+- C5 every word works: tie. v2 102 chars vs v1 105, three beats, no pad.
 
-## 5-pass edit on the winner
+Verdict: v2 wins C2/C3/C4, ties C1/C5 — passes the gate. This is
+an internal simulation, not the house judge; no rank is promised.
 
-1. Structure: update -> reversal -> year -> sign-off. Keep.
-2. Cuts (25%): draft was "Family update: a phone scammer called me
-   today and hung up on me after 40 minutes because I was only
-   halfway through telling him about 1978. Love, Grandpa." Cut
-   "Family", "called me today", "because", "telling him about".
-3. Clarity: a 12-year-old gets scammer, 40 minutes, 1978 = old story.
-4. Voice aloud: "Update:" + caps "ME" + "Love, Grandpa." is how a
-   grandfather actually texts the family chat.
-5. Power: "only halfway through 1978" last before sign-off; the year
-   does the work of a whole war-story paragraph.
-
-Final line (105 chars):
-Update: the phone scammer hung up on ME after 40 minutes. I was only halfway through 1978. Love, Grandpa.
+Final line (102 chars):
+Update: please label the baby photos. I just sent "He has your eyes" to a baked potato. Love, Grandpa.
